@@ -1,1 +1,1 @@
-Welcome to the stardewtracker wiki!
+Pages on your right... -->
