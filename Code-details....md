@@ -1,4 +1,4 @@
-The database has two main tables, the items table, and the recipes table.
+The database has two main tables, the items table, and the recipes table.  (Disclaimer: the sql file was exported from Postgres, so it may need some tweaking before you can import it into a different database.  Might even need to create a user called "stardewuser" in your DB.)
 
 The items table lists everything (items, quests, fish, bundles, etc.), and includes data about those things.  e.g., A Pumpkin is a crop, you need to ship it, and it grows in Fall.  A Fried Egg is a cooking item.  Both are items we're tracking.
 
